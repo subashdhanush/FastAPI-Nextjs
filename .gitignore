@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Backend secrets
+fastapi_crud/.env
+
+# Next.js
+student-frontend/node_modules/
+student-frontend/.next/
+student-frontend/out/
+
+# Frontend secrets
+student-frontend/.env.local
+student-frontend/.env.*.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
